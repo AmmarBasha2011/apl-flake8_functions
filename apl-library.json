@@ -1,20 +1,20 @@
 {
-  "name": "flake8_functions",
-  "package": "flake8-functions",
-  "version": "1.0.0",
-  "title": "مكتبة flake8_functions — مكتبة flake8_functions للغة APL للغة APL",
-  "description": "مكتبة flake8_functions للغة APL. كلمات عربية للغة APL تلف حزمة flake8_functions.",
-  "entry": "flake8_functions_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flake8-functions"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flake8_functions"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flake8_functions"
+ "name": "flake8_functions",
+ "package": "flake8-functions",
+ "version": "1.0.0",
+ "title": "مكتبة flake8_functions للغة APL",
+ "description": "مكتبة flake8_functions للغة APL. كلمات عربية للغة APL تلف حزمة flake8_functions.",
+ "entry": "flake8_functions_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flake8-functions"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flake8_functions"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flake8_functions"
 }
